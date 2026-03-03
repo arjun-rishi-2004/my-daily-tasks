@@ -22,7 +22,7 @@ const Index = () => {
     const trimmed = input.trim();
     if (!trimmed) return;
     setTodos((prev) => [
-      { id: crypto.randomUUID(), text: trimmed, completed: false },
+      { id: Date.now().toString(), text: trimmed, completed: false },
       ...prev,
     ]);
     setInput("");
